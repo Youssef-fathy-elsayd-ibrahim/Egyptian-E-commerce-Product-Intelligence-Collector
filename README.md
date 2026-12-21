@@ -206,7 +206,7 @@ No API key is implemented or required by the current DummyJSON integration.
 
 ## Running the Project
 
-The VS Code launch configuration executes `python -m src.main`.
+The VS Code launch configuration executes `python -m src.main` or `python -m app.py`.
 
 From the terminal:
 
