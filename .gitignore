@@ -53,7 +53,7 @@ service-account*.json
 # ==================================================
 
 /data/
-
+/linkedin post/
 # Local database files (for possible future use)
 *.db
 *.sqlite

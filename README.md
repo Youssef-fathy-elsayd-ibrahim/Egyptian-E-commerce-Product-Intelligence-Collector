@@ -1,4 +1,14 @@
-# Egyptian E-commerce Product Intelligence Collector
+<h1 align="center">
+  Egyptian E-commerce Product Intelligence Collector
+</h1>
+
+<p align="center">
+  <img
+    src="assets/images/Egyptian E-Commerce Data Pipeline Showcase.png"
+    alt="Egyptian E-commerce Product Intelligence Collector - Project Cover"
+    width="700"
+  />
+</p>
 
 ## Project Overview
 
